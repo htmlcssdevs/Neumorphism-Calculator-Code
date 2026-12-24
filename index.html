@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Neumorphism Calculator</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow blue"></div>
+  <div class="glow pink"></div>
+
+  <main class="stage">
+    <!-- Mode toggle -->
+    <div class="mode-pill">
+      <span class="mode-label" id="modeLabel">Normal Mode</span>
+      <button class="switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Toggle pro mode (dark theme)">
+        <span class="knob"></span>
+      </button>
+    </div>
+
+    <!-- Calculator -->
+    <section class="calculator" aria-label="Calculator">
+      <div class="display" aria-live="polite">
+        <div class="expression" id="expression"></div>
+        <div class="value" id="value">0</div>
+      </div>
+      <div class="keys" id="keys">
+        <button class="key clear" data-action="clear" type="button">AC</button>
+        <button class="key" data-action="negate" type="button">+/-</button>
+        <button class="key" data-action="percent" type="button">%</button>
+        <button class="key op" data-op="÷" type="button" aria-label="Divide">÷</button>
+
+        <button class="key" data-digit="7" type="button">7</button>
+        <button class="key" data-digit="8" type="button">8</button>
+        <button class="key" data-digit="9" type="button">9</button>
+        <button class="key op" data-op="×" type="button" aria-label="Multiply">×</button>
+
+        <button class="key" data-digit="4" type="button">4</button>
+        <button class="key" data-digit="5" type="button">5</button>
+        <button class="key" data-digit="6" type="button">6</button>
+        <button class="key op" data-op="−" type="button" aria-label="Subtract">−</button>
+
+        <button class="key" data-digit="1" type="button">1</button>
+        <button class="key" data-digit="2" type="button">2</button>
+        <button class="key" data-digit="3" type="button">3</button>
+        <button class="key op" data-op="+" type="button" aria-label="Add">+</button>
+
+        <button class="key zero" data-digit="0" type="button">0</button>
+        <button class="key" data-action="dot" type="button">.</button>
+        <button class="key equals" data-action="equals" type="button" aria-label="Equals">=</button>
+      </div>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
